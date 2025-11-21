@@ -48,4 +48,4 @@ __used __section("__version_ext_names") =
 MODULE_INFO(depends, "hello1");
 
 
-MODULE_INFO(srcversion, "2590DA0F898658EBEFDF8A2");
+MODULE_INFO(srcversion, "1F054CBAD8A149558E212A0");

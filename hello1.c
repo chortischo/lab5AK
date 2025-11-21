@@ -6,7 +6,7 @@
 #include <linux/ktime.h>
 #include "hello1.h"
 
-MODULE_AUTHOR("Omelchenko Bohdan");
+MODULE_AUTHOR("Honcharov T.V.");
 MODULE_DESCRIPTION("hello module 1");
 MODULE_LICENSE("Dual BSD/GPL");
 
